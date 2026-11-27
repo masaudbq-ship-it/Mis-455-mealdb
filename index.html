@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MealDB Search App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>🍽️ MealDB Explorer</h1>
+    <p>Search meals by name or ingredient</p>
+    <form id="search-form" class="search-box">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search meals (e.g., chicken, pasta, cake)..."
+        required
+      />
+      <button type="submit" id="search-btn">Search</button>
+    </form>
+  </header>
+
+  <main class="container">
+    <p id="status-msg" class="status-msg"></p>
+    <div id="meals-container" class="meals-grid"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
